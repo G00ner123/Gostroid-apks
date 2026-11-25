@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "name": "My Gostroid Repo",
+  "generated": 1795640702,
+  "ledger_head": {
+    "seq": 1,
+    "hash": "1aeb01f359fea2475e826a65b91c4f6b89fbebbed8505ee2ee4c26cff431a75c"
+  },
+  "apps": [
+    {
+      "id": "app.gostroid.store",
+      "name": "Gostroid",
+      "summary": "",
+      "description": "",
+      "features": [],
+      "categories": [],
+      "license": "",
+      "source": "",
+      "website": "",
+      "anti_features": [],
+      "versions": [
+        {
+          "version_code": 3,
+          "version_name": "0.3.0",
+          "apk": "apk/app.gostroid.store_3.apk",
+          "size": 30094847,
+          "sha256": "bfb4a76e3a01040f996593fe2ceedb7584ad65c0aff1ee5a1adb290410a248c9",
+          "signer_sha256": "1d04dd7e6185d64ad9c44407839ea114fbeb91255bc4cb26d23e4d97abcb80f2",
+          "min_sdk": 0,
+          "target_sdk": 36,
+          "abis": [
+            "arm64-v8a",
+            "armeabi-v7a",
+            "x86",
+            "x86_64"
+          ],
+          "permissions": [
+            "android.permission.INTERNET",
+            "android.permission.QUERY_ALL_PACKAGES",
+            "android.permission.REQUEST_INSTALL_PACKAGES",
+            "app.gostroid.store.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+          ],
+          "trackers": [],
+          "ads": [],
+          "domains": [
+            "github.com",
+            "goo.gle",
+            "raw.githubusercontent.com",
+            "youtrack.jetbrains.com"
+          ],
+          "added": 1795640673,
+          "changelog": ""
+        }
+      ]
+    }
+  ]
+}
