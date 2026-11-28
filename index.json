@@ -1,10 +1,10 @@
 {
   "format": 1,
   "name": "Gostroid official repository",
-  "generated": 1795821911,
+  "generated": 1795876739,
   "ledger_head": {
-    "seq": 3,
-    "hash": "0d7f1a5e766ffc911f1ade74cc45a5eb89d148ae08c6c284dc0872fdab6862e3"
+    "seq": 4,
+    "hash": "de46e048e72a43c704ae3985de23eff73c0f40354b146fcbe5af4f1c0ab1ddd0"
   },
   "apps": [
     {
@@ -19,6 +19,43 @@
       "website": "",
       "anti_features": [],
       "versions": [
+        {
+          "version_code": 2,
+          "version_name": "0.3.0",
+          "apk": "apk/app.apem_2.apk",
+          "size": 27088231,
+          "sha256": "a47f54117a9bd2c2e47296f4b2487f32d5398d151da61a6fcd5892318e7ce7a0",
+          "signer_sha256": "1d04dd7e6185d64ad9c44407839ea114fbeb91255bc4cb26d23e4d97abcb80f2",
+          "min_sdk": 0,
+          "target_sdk": 37,
+          "abis": [
+            "arm64-v8a"
+          ],
+          "permissions": [
+            "android.permission.ACCESS_NETWORK_STATE",
+            "android.permission.ACCESS_WIFI_STATE",
+            "android.permission.BLUETOOTH_CONNECT",
+            "android.permission.BLUETOOTH_SCAN",
+            "android.permission.CAMERA",
+            "android.permission.CHANGE_WIFI_MULTICAST_STATE",
+            "android.permission.FOREGROUND_SERVICE",
+            "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+            "android.permission.INTERNET",
+            "android.permission.NEARBY_WIFI_DEVICES",
+            "android.permission.POST_NOTIFICATIONS",
+            "app.apem.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+          ],
+          "trackers": [],
+          "ads": [],
+          "services": [],
+          "domains": [
+            "192.168.0.10",
+            "goo.gle",
+            "youtrack.jetbrains.com"
+          ],
+          "added": 1795876734,
+          "changelog": ""
+        },
         {
           "version_code": 1,
           "version_name": "0.1.0",
