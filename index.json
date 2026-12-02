@@ -2,10 +2,10 @@
   "format": 1,
   "name": "Gostroid official repository",
   "mirrors": [],
-  "generated": 1796218660,
+  "generated": 1796248142,
   "ledger_head": {
-    "seq": 16,
-    "hash": "01e8cc495176db7146c3795ae039b4574f189f8c4dd64de42446e58bde49f91e"
+    "seq": 17,
+    "hash": "872a133a23c2c753eb9f5164e829b55a7be50aa625718c5f97634998aaa81b75"
   },
   "apps": [
     {
@@ -576,6 +576,48 @@
       "icon": "",
       "icon_sha256": "",
       "versions": [
+        {
+          "version_code": 6,
+          "version_name": "0.6.0",
+          "apk": "apk/app.gostroid.store_6.apk",
+          "size": 30342030,
+          "sha256": "a6bef1806f419527a0423eb1cb82b3c7da26029980b774a6734470b2af250aa5",
+          "signer_sha256": "1d04dd7e6185d64ad9c44407839ea114fbeb91255bc4cb26d23e4d97abcb80f2",
+          "min_sdk": 35,
+          "target_sdk": 36,
+          "abis": [
+            "arm64-v8a",
+            "armeabi-v7a",
+            "x86",
+            "x86_64"
+          ],
+          "permissions": [
+            "android.permission.ACCESS_NETWORK_STATE",
+            "android.permission.FOREGROUND_SERVICE",
+            "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+            "android.permission.INTERNET",
+            "android.permission.POST_NOTIFICATIONS",
+            "android.permission.QUERY_ALL_PACKAGES",
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            "android.permission.REQUEST_DELETE_PACKAGES",
+            "android.permission.REQUEST_INSTALL_PACKAGES",
+            "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION",
+            "app.gostroid.store.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+          ],
+          "trackers": [],
+          "ads": [],
+          "services": [],
+          "domains": [
+            "codeberg.org",
+            "github.com",
+            "gitlab.com",
+            "goo.gle",
+            "raw.githubusercontent.com",
+            "youtrack.jetbrains.com"
+          ],
+          "added": 1796248098,
+          "changelog": "Automatische Aktualisierung bei app start, Sicherheits lücken behebung, bugg fixes"
+        },
         {
           "version_code": 4,
           "version_name": "0.4.0",
