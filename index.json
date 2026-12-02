@@ -2,10 +2,10 @@
   "format": 1,
   "name": "Gostroid official repository",
   "mirrors": [],
-  "generated": 1796248142,
+  "generated": 1796249296,
   "ledger_head": {
-    "seq": 17,
-    "hash": "872a133a23c2c753eb9f5164e829b55a7be50aa625718c5f97634998aaa81b75"
+    "seq": 18,
+    "hash": "9b15fea1db736b20394c7919cbbe954d0acecffe60d78852c48a4b98b5d4ecc4"
   },
   "apps": [
     {
@@ -22,6 +22,46 @@
       "icon": "",
       "icon_sha256": "",
       "versions": [
+        {
+          "version_code": 21,
+          "version_name": "0.9.3",
+          "apk": "apk/app.apem_21.apk",
+          "size": 40503271,
+          "sha256": "91fc1cb7f475fdbe882c9110dc1c127441246688635c894c26e46c944dfde7a7",
+          "signer_sha256": "1d04dd7e6185d64ad9c44407839ea114fbeb91255bc4cb26d23e4d97abcb80f2",
+          "min_sdk": 35,
+          "target_sdk": 37,
+          "abis": [
+            "arm64-v8a"
+          ],
+          "permissions": [
+            "android.permission.ACCESS_LOCAL_NETWORK",
+            "android.permission.ACCESS_NETWORK_STATE",
+            "android.permission.ACCESS_WIFI_STATE",
+            "android.permission.BLUETOOTH_CONNECT",
+            "android.permission.BLUETOOTH_SCAN",
+            "android.permission.CAMERA",
+            "android.permission.CHANGE_WIFI_MULTICAST_STATE",
+            "android.permission.CHANGE_WIFI_STATE",
+            "android.permission.FOREGROUND_SERVICE",
+            "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+            "android.permission.INTERNET",
+            "android.permission.NEARBY_WIFI_DEVICES",
+            "android.permission.POST_NOTIFICATIONS",
+            "android.permission.WAKE_LOCK",
+            "app.apem.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+          ],
+          "trackers": [],
+          "ads": [],
+          "services": [],
+          "domains": [
+            "192.168.0.10",
+            "goo.gle",
+            "youtrack.jetbrains.com"
+          ],
+          "added": 1796249273,
+          "changelog": "Fehlerbehebung, TOR Verbesserung"
+        },
         {
           "version_code": 20,
           "version_name": "0.9.2",
