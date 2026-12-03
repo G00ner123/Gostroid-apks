@@ -2,10 +2,10 @@
   "format": 1,
   "name": "Gostroid official repository",
   "mirrors": [],
-  "generated": 1796330449,
+  "generated": 1796334182,
   "ledger_head": {
-    "seq": 19,
-    "hash": "e4d6347e4a0eeea3b52828c820d2f7c4f4336313bc5d93f20c3213699113bda1"
+    "seq": 20,
+    "hash": "a6159618dae5c3b9599f8c661ab55b491f342101759b5557af94cc9f17d6953b"
   },
   "apps": [
     {
@@ -22,6 +22,46 @@
       "icon": "",
       "icon_sha256": "",
       "versions": [
+        {
+          "version_code": 23,
+          "version_name": "0.10.1",
+          "apk": "apk/app.apem_23.apk",
+          "size": 40571087,
+          "sha256": "0868a89e53e1c244eac09409f4692bab1b73f9fa2e45bf5ea84da3252bbe0fa9",
+          "signer_sha256": "1d04dd7e6185d64ad9c44407839ea114fbeb91255bc4cb26d23e4d97abcb80f2",
+          "min_sdk": 35,
+          "target_sdk": 37,
+          "abis": [
+            "arm64-v8a"
+          ],
+          "permissions": [
+            "android.permission.ACCESS_LOCAL_NETWORK",
+            "android.permission.ACCESS_NETWORK_STATE",
+            "android.permission.ACCESS_WIFI_STATE",
+            "android.permission.BLUETOOTH_CONNECT",
+            "android.permission.BLUETOOTH_SCAN",
+            "android.permission.CAMERA",
+            "android.permission.CHANGE_WIFI_MULTICAST_STATE",
+            "android.permission.CHANGE_WIFI_STATE",
+            "android.permission.FOREGROUND_SERVICE",
+            "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+            "android.permission.INTERNET",
+            "android.permission.NEARBY_WIFI_DEVICES",
+            "android.permission.POST_NOTIFICATIONS",
+            "android.permission.WAKE_LOCK",
+            "app.apem.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+          ],
+          "trackers": [],
+          "ads": [],
+          "services": [],
+          "domains": [
+            "192.168.0.10",
+            "goo.gle",
+            "youtrack.jetbrains.com"
+          ],
+          "added": 1796334178,
+          "changelog": "tor fix"
+        },
         {
           "version_code": 22,
           "version_name": "0.10.0",
