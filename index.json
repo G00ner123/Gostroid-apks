@@ -2,10 +2,10 @@
   "format": 1,
   "name": "Gostroid official repository",
   "mirrors": [],
-  "generated": 1796390549,
+  "generated": 1796912119,
   "ledger_head": {
-    "seq": 21,
-    "hash": "5477604d3906677024f3fadf3e9d86eccdc1ce506846025ae278e871a04708d4"
+    "seq": 22,
+    "hash": "637bbe6ee003f3901e5180b653071458aefe97ea5f4555827bc133db75d88ffa"
   },
   "apps": [
     {
@@ -845,6 +845,60 @@
           ],
           "added": 1795640673,
           "changelog": ""
+        }
+      ]
+    },
+    {
+      "id": "dev.funkstille",
+      "name": "Funkstille",
+      "summary": "",
+      "description": "",
+      "features": [],
+      "categories": [],
+      "license": "",
+      "source": "",
+      "website": "",
+      "anti_features": [],
+      "icon": "",
+      "icon_sha256": "",
+      "versions": [
+        {
+          "version_code": 1,
+          "version_name": "0.1.0",
+          "apk": "apk/dev.funkstille_1.apk",
+          "size": 2308466,
+          "sha256": "4eeb2da89eae781460c350bf07aee18d9d4829cd82ebf3244478d3ea5c250894",
+          "signer_sha256": "59d38827182234369a6e73031bfbf28f873824a15b41650be7c84f2b20f1d0d5",
+          "min_sdk": 31,
+          "target_sdk": 36,
+          "abis": [
+            "arm64-v8a",
+            "armeabi-v7a",
+            "x86",
+            "x86_64"
+          ],
+          "permissions": [
+            "android.permission.FOREGROUND_SERVICE",
+            "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+            "android.permission.POST_NOTIFICATIONS",
+            "android.permission.QUERY_ALL_PACKAGES",
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+            "android.permission.SCHEDULE_EXACT_ALARM",
+            "android.permission.USE_EXACT_ALARM",
+            "dev.funkstille.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            "moe.shizuku.manager.permission.API_V23"
+          ],
+          "trackers": [],
+          "ads": [],
+          "services": [],
+          "domains": [
+            "goo.gle",
+            "shizuku.rikka.app",
+            "youtrack.jetbrains.com"
+          ],
+          "added": 1796912079,
+          "changelog": "Erstversion. Tool für kappen der funkverbindung/Advanced Flugmodus."
         }
       ]
     }
