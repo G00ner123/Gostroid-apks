@@ -2,10 +2,10 @@
   "format": 1,
   "name": "Gostroid official repository",
   "mirrors": [],
-  "generated": 1797029185,
+  "generated": 1797029440,
   "ledger_head": {
-    "seq": 26,
-    "hash": "1a8a0021826d06fa6bfdea1faf85d547bfa3abec392e0ce97f38034b8fac0993"
+    "seq": 27,
+    "hash": "c5314fd9bc01c8adb99ac6314e1f08349113e1429302791cfe526de7e8a8c261"
   },
   "apps": [
     {
@@ -956,6 +956,49 @@
       "icon": "",
       "icon_sha256": "",
       "versions": [
+        {
+          "version_code": 4,
+          "version_name": "0.3.1",
+          "apk": "apk/dev.funkstille_4.apk",
+          "size": 2407050,
+          "sha256": "ee4a84ef6a8a29ab5edf46bd87f2a44cfef4a85dbb946b4941076911391fbf4e",
+          "signer_sha256": "59d38827182234369a6e73031bfbf28f873824a15b41650be7c84f2b20f1d0d5",
+          "min_sdk": 31,
+          "target_sdk": 36,
+          "abis": [
+            "arm64-v8a",
+            "armeabi-v7a",
+            "x86",
+            "x86_64"
+          ],
+          "permissions": [
+            "android.permission.ACCESS_WIFI_STATE",
+            "android.permission.BLUETOOTH",
+            "android.permission.BLUETOOTH_ADMIN",
+            "android.permission.CHANGE_WIFI_STATE",
+            "android.permission.FOREGROUND_SERVICE",
+            "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+            "android.permission.NFC",
+            "android.permission.POST_NOTIFICATIONS",
+            "android.permission.QUERY_ALL_PACKAGES",
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+            "android.permission.SCHEDULE_EXACT_ALARM",
+            "android.permission.USE_EXACT_ALARM",
+            "dev.funkstille.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            "moe.shizuku.manager.permission.API_V23"
+          ],
+          "trackers": [],
+          "ads": [],
+          "services": [],
+          "domains": [
+            "goo.gle",
+            "shizuku.rikka.app",
+            "youtrack.jetbrains.com"
+          ],
+          "added": 1797029437,
+          "changelog": ""
+        },
         {
           "version_code": 3,
           "version_name": "0.3.0",
