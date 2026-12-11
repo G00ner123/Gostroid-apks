@@ -2,10 +2,10 @@
   "format": 1,
   "name": "Gostroid official repository",
   "mirrors": [],
-  "generated": 1796912119,
+  "generated": 1796995669,
   "ledger_head": {
-    "seq": 22,
-    "hash": "637bbe6ee003f3901e5180b653071458aefe97ea5f4555827bc133db75d88ffa"
+    "seq": 23,
+    "hash": "6d334f636106fa9af2f71c790879bac38a37957ef3c34f92f19eb682ea03cf7d"
   },
   "apps": [
     {
@@ -845,6 +845,59 @@
           ],
           "added": 1795640673,
           "changelog": ""
+        }
+      ]
+    },
+    {
+      "id": "de.gooner.handyserver",
+      "name": "Handy-Server",
+      "summary": "",
+      "description": "",
+      "features": [],
+      "categories": [],
+      "license": "",
+      "source": "",
+      "website": "",
+      "anti_features": [],
+      "icon": "",
+      "icon_sha256": "",
+      "versions": [
+        {
+          "version_code": 1,
+          "version_name": "0.1.0",
+          "apk": "apk/de.gooner.handyserver_1.apk",
+          "size": 9961029,
+          "sha256": "9dea4bfc453458051e90b8246f0c3effbacb0ab0696b0c5512eb637a1f8f6767",
+          "signer_sha256": "6a41d9f9677c1f1e061f47600c89a8aa0bd7b2877e56fd73d9462c101abfefeb",
+          "min_sdk": 26,
+          "target_sdk": 35,
+          "abis": [
+            "arm64-v8a",
+            "armeabi-v7a",
+            "x86",
+            "x86_64"
+          ],
+          "permissions": [
+            "android.permission.ACCESS_NETWORK_STATE",
+            "android.permission.ACCESS_WIFI_STATE",
+            "android.permission.FOREGROUND_SERVICE",
+            "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+            "android.permission.INTERNET",
+            "android.permission.POST_NOTIFICATIONS",
+            "android.permission.WAKE_LOCK",
+            "de.gooner.handyserver.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+          ],
+          "trackers": [],
+          "ads": [],
+          "services": [],
+          "domains": [
+            "goo.gle",
+            "issuetracker.google.com",
+            "www.bouncycastle.org",
+            "youtrack.jetbrains.com"
+          ],
+          "added": 1796995646,
+          "changelog": "Handy Server für Zeugs"
         }
       ]
     },
