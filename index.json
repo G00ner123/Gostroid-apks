@@ -2,10 +2,10 @@
   "format": 1,
   "name": "Gostroid official repository",
   "mirrors": [],
-  "generated": 1797029440,
+  "generated": 1797091350,
   "ledger_head": {
-    "seq": 27,
-    "hash": "c5314fd9bc01c8adb99ac6314e1f08349113e1429302791cfe526de7e8a8c261"
+    "seq": 28,
+    "hash": "65d33f7e1c70dcaca3e48ea7b371f1dd9c91ef7f7d002cd018d9313566875bfa"
   },
   "apps": [
     {
@@ -777,6 +777,50 @@
       "icon": "",
       "icon_sha256": "",
       "versions": [
+        {
+          "version_code": 8,
+          "version_name": "0.8.0",
+          "apk": "apk/app.gostroid.store_8.apk",
+          "size": 30424102,
+          "sha256": "8f5daa355f0372c02b39c0ba8458312093c6ded7b69c60726989dd183f5cb1d3",
+          "signer_sha256": "1d04dd7e6185d64ad9c44407839ea114fbeb91255bc4cb26d23e4d97abcb80f2",
+          "min_sdk": 35,
+          "target_sdk": 36,
+          "abis": [
+            "arm64-v8a",
+            "armeabi-v7a",
+            "x86",
+            "x86_64"
+          ],
+          "permissions": [
+            "android.permission.ACCESS_NETWORK_STATE",
+            "android.permission.FOREGROUND_SERVICE",
+            "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+            "android.permission.INTERNET",
+            "android.permission.POST_NOTIFICATIONS",
+            "android.permission.QUERY_ALL_PACKAGES",
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            "android.permission.REQUEST_DELETE_PACKAGES",
+            "android.permission.REQUEST_INSTALL_PACKAGES",
+            "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION",
+            "app.gostroid.store.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+          ],
+          "trackers": [],
+          "ads": [],
+          "services": [],
+          "domains": [
+            "check.torproject.org",
+            "codeberg.org",
+            "github.com",
+            "gitlab.com",
+            "goo.gle",
+            "i2p-projekt.i2p",
+            "raw.githubusercontent.com",
+            "youtrack.jetbrains.com"
+          ],
+          "added": 1797091314,
+          "changelog": "Bug fixes"
+        },
         {
           "version_code": 6,
           "version_name": "0.6.0",
