@@ -2,10 +2,10 @@
   "format": 1,
   "name": "Gostroid official repository",
   "mirrors": [],
-  "generated": 1797460186,
+  "generated": 1797634895,
   "ledger_head": {
-    "seq": 29,
-    "hash": "7ec0c815fb444ced92c8770b1600087a112fec69bd4b3e1d6da0e380892dc470"
+    "seq": 30,
+    "hash": "80d6c39957235894fd8e7e8ec6bf99a2bc37cc237d900dd809a25758ac7b662d"
   },
   "apps": [
     {
@@ -1043,6 +1043,50 @@
       "icon": "",
       "icon_sha256": "",
       "versions": [
+        {
+          "version_code": 5,
+          "version_name": "0.3.2",
+          "apk": "apk/dev.funkstille_5.apk",
+          "size": 2407134,
+          "sha256": "fe89efcf2f5748576a92babfe88b69ddf8c3b66205eef8dbab02217466306d48",
+          "signer_sha256": "0403a550b88182e81c73bce4e3b8b5bcaacbf26a014d74f9b3f155f41dd64c6a",
+          "min_sdk": 31,
+          "target_sdk": 36,
+          "abis": [
+            "arm64-v8a",
+            "armeabi-v7a",
+            "x86",
+            "x86_64"
+          ],
+          "permissions": [
+            "android.permission.ACCESS_WIFI_STATE",
+            "android.permission.BLUETOOTH",
+            "android.permission.BLUETOOTH_ADMIN",
+            "android.permission.CHANGE_WIFI_STATE",
+            "android.permission.FOREGROUND_SERVICE",
+            "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+            "android.permission.NFC",
+            "android.permission.POST_NOTIFICATIONS",
+            "android.permission.QUERY_ALL_PACKAGES",
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+            "android.permission.SCHEDULE_EXACT_ALARM",
+            "android.permission.USE_EXACT_ALARM",
+            "android.permission.WAKE_LOCK",
+            "dev.funkstille.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            "moe.shizuku.manager.permission.API_V23"
+          ],
+          "trackers": [],
+          "ads": [],
+          "services": [],
+          "domains": [
+            "goo.gle",
+            "shizuku.rikka.app",
+            "youtrack.jetbrains.com"
+          ],
+          "added": 1797634890,
+          "changelog": ""
+        },
         {
           "version_code": 4,
           "version_name": "0.3.1",
