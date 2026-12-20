@@ -2,10 +2,10 @@
   "format": 1,
   "name": "Gostroid official repository",
   "mirrors": [],
-  "generated": 1797800464,
+  "generated": 1797801806,
   "ledger_head": {
-    "seq": 32,
-    "hash": "5d7d768240d62773642c654cf658407d1acf82be9dcc192841dcb10fa42368bb"
+    "seq": 33,
+    "hash": "847c27fd4e274ff1880233c5969f762441404254a06bd0b7ce99c9458a590515"
   },
   "apps": [
     {
@@ -777,6 +777,40 @@
       "icon": "",
       "icon_sha256": "",
       "versions": [
+        {
+          "version_code": 3,
+          "version_name": "0.2.0",
+          "apk": "apk/app.gostroid.galerie_3.apk",
+          "size": 5143528,
+          "sha256": "ac4ce494e2c146f95cfdb5bc95776b3d1dc3bf6ad1dea18f3ad61fbd8149bcb3",
+          "signer_sha256": "1d04dd7e6185d64ad9c44407839ea114fbeb91255bc4cb26d23e4d97abcb80f2",
+          "min_sdk": 30,
+          "target_sdk": 36,
+          "abis": [
+            "arm64-v8a",
+            "armeabi-v7a",
+            "x86",
+            "x86_64"
+          ],
+          "permissions": [
+            "android.permission.ACCESS_NETWORK_STATE",
+            "android.permission.READ_MEDIA_IMAGES",
+            "android.permission.READ_MEDIA_VIDEO",
+            "app.gostroid.galerie.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+          ],
+          "trackers": [],
+          "ads": [],
+          "services": [],
+          "domains": [
+            "aomedia.org",
+            "developer.apple.com",
+            "goo.gle",
+            "ns.adobe.com",
+            "youtrack.jetbrains.com"
+          ],
+          "added": 1797801804,
+          "changelog": ""
+        },
         {
           "version_code": 2,
           "version_name": "0.1.1",
