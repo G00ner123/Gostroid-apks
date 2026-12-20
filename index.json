@@ -2,10 +2,10 @@
   "format": 1,
   "name": "Gostroid official repository",
   "mirrors": [],
-  "generated": 1797799098,
+  "generated": 1797800464,
   "ledger_head": {
-    "seq": 31,
-    "hash": "09c0317dbea7c55a63e433e5632f65efde4e0856190e35e16821a3fc1b85da35"
+    "seq": 32,
+    "hash": "5d7d768240d62773642c654cf658407d1acf82be9dcc192841dcb10fa42368bb"
   },
   "apps": [
     {
@@ -760,6 +760,56 @@
           ],
           "added": 1795821893,
           "changelog": ""
+        }
+      ]
+    },
+    {
+      "id": "app.gostroid.galerie",
+      "name": "Galerie",
+      "summary": "",
+      "description": "",
+      "features": [],
+      "categories": [],
+      "license": "",
+      "source": "",
+      "website": "",
+      "anti_features": [],
+      "icon": "",
+      "icon_sha256": "",
+      "versions": [
+        {
+          "version_code": 2,
+          "version_name": "0.1.1",
+          "apk": "apk/app.gostroid.galerie_2.apk",
+          "size": 5143524,
+          "sha256": "5762bd93d403a54990f0dbac7513e012d057087b13e386f4ecbd17004f28b613",
+          "signer_sha256": "1d04dd7e6185d64ad9c44407839ea114fbeb91255bc4cb26d23e4d97abcb80f2",
+          "min_sdk": 30,
+          "target_sdk": 36,
+          "abis": [
+            "arm64-v8a",
+            "armeabi-v7a",
+            "x86",
+            "x86_64"
+          ],
+          "permissions": [
+            "android.permission.ACCESS_NETWORK_STATE",
+            "android.permission.READ_MEDIA_IMAGES",
+            "android.permission.READ_MEDIA_VIDEO",
+            "app.gostroid.galerie.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+          ],
+          "trackers": [],
+          "ads": [],
+          "services": [],
+          "domains": [
+            "aomedia.org",
+            "developer.apple.com",
+            "goo.gle",
+            "ns.adobe.com",
+            "youtrack.jetbrains.com"
+          ],
+          "added": 1797800422,
+          "changelog": "Privacy Optimized offline tresor photo management app"
         }
       ]
     },
