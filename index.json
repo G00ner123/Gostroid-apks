@@ -2,10 +2,10 @@
   "format": 1,
   "name": "Gostroid official repository",
   "mirrors": [],
-  "generated": 1797856115,
+  "generated": 1797856584,
   "ledger_head": {
-    "seq": 34,
-    "hash": "1cc6bc89cdef9914e98cd6f1e9e0f0ca89cf444c4b72d8620bde99a201025bef"
+    "seq": 35,
+    "hash": "163eeb47343855aeee0c411ad8402875c2800861358aece4597889fc39f2756c"
   },
   "apps": [
     {
@@ -1416,6 +1416,50 @@
           ],
           "added": 1796912079,
           "changelog": "Erstversion. Tool für kappen der funkverbindung/Advanced Flugmodus."
+        }
+      ]
+    },
+    {
+      "id": "org.gostroid.gostnotes",
+      "name": "Notizen",
+      "summary": "",
+      "description": "",
+      "features": [],
+      "categories": [],
+      "license": "",
+      "source": "",
+      "website": "",
+      "anti_features": [],
+      "icon": "",
+      "icon_sha256": "",
+      "versions": [
+        {
+          "version_code": 1,
+          "version_name": "0.1.0",
+          "apk": "apk/org.gostroid.gostnotes_1.apk",
+          "size": 3109587,
+          "sha256": "2ac9439718d3967b9c23f4e224a65076bc3ada4791fc949b058f54582ce19fc9",
+          "signer_sha256": "d04c94eac4228efc9d8769c70bd726fe9b555c46c3f94e2d496e9c5b7f87f55b",
+          "min_sdk": 30,
+          "target_sdk": 36,
+          "abis": [
+            "arm64-v8a",
+            "armeabi-v7a",
+            "x86",
+            "x86_64"
+          ],
+          "permissions": [
+            "org.gostroid.gostnotes.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+          ],
+          "trackers": [],
+          "ads": [],
+          "services": [],
+          "domains": [
+            "goo.gle",
+            "youtrack.jetbrains.com"
+          ],
+          "added": 1797856552,
+          "changelog": "Privacy focused offline note app"
         }
       ]
     }
