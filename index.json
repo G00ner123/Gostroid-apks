@@ -2,10 +2,10 @@
   "format": 1,
   "name": "Gostroid official repository",
   "mirrors": [],
-  "generated": 1797858748,
+  "generated": 1797872874,
   "ledger_head": {
-    "seq": 36,
-    "hash": "9e4cc3968c25726bf148d2b3c282583e8cd88c3de9396950df4b0d5e4ec77bd9"
+    "seq": 37,
+    "hash": "35d9d7af83094503d55443dfaf61ee343895a434477bddaeab1fe35e07f5bcca"
   },
   "apps": [
     {
@@ -884,7 +884,7 @@
     {
       "id": "app.gostroid.store",
       "name": "Gostroid",
-      "summary": "",
+      "summary": "Privacy Focused Android App-Store for Android 15+",
       "description": "",
       "features": [],
       "categories": [],
@@ -895,6 +895,51 @@
       "icon": "",
       "icon_sha256": "",
       "versions": [
+        {
+          "version_code": 12,
+          "version_name": "0.12.0",
+          "apk": "apk/app.gostroid.store_12.apk",
+          "size": 30522434,
+          "sha256": "bd310cfbd7c29e62d2307687fb05b1b5d47c8cdb768d1ae81e26ec07e6b0ae18",
+          "signer_sha256": "1d04dd7e6185d64ad9c44407839ea114fbeb91255bc4cb26d23e4d97abcb80f2",
+          "min_sdk": 35,
+          "target_sdk": 36,
+          "abis": [
+            "arm64-v8a",
+            "armeabi-v7a",
+            "x86",
+            "x86_64"
+          ],
+          "permissions": [
+            "android.permission.ACCESS_NETWORK_STATE",
+            "android.permission.FOREGROUND_SERVICE",
+            "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+            "android.permission.INTERNET",
+            "android.permission.POST_NOTIFICATIONS",
+            "android.permission.QUERY_ALL_PACKAGES",
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            "android.permission.REQUEST_DELETE_PACKAGES",
+            "android.permission.REQUEST_INSTALL_PACKAGES",
+            "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION",
+            "app.gostroid.store.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+          ],
+          "trackers": [],
+          "ads": [],
+          "services": [],
+          "domains": [
+            "api.github.com",
+            "check.torproject.org",
+            "codeberg.org",
+            "github.com",
+            "gitlab.com",
+            "goo.gle",
+            "i2p-projekt.i2p",
+            "raw.githubusercontent.com",
+            "youtrack.jetbrains.com"
+          ],
+          "added": 1797872799,
+          "changelog": "Bug fix"
+        },
         {
           "version_code": 11,
           "version_name": "0.11.0",
