@@ -2,10 +2,10 @@
   "format": 1,
   "name": "Gostroid official repository",
   "mirrors": [],
-  "generated": 1797856584,
+  "generated": 1797858748,
   "ledger_head": {
-    "seq": 35,
-    "hash": "163eeb47343855aeee0c411ad8402875c2800861358aece4597889fc39f2756c"
+    "seq": 36,
+    "hash": "9e4cc3968c25726bf148d2b3c282583e8cd88c3de9396950df4b0d5e4ec77bd9"
   },
   "apps": [
     {
@@ -1433,6 +1433,34 @@
       "icon": "",
       "icon_sha256": "",
       "versions": [
+        {
+          "version_code": 2,
+          "version_name": "0.1.1",
+          "apk": "apk/org.gostroid.gostnotes_2.apk",
+          "size": 3109587,
+          "sha256": "740be2109a7fd589c551fdd41ab8e6052653926604adf79b7e71ad875a7d1e6b",
+          "signer_sha256": "d04c94eac4228efc9d8769c70bd726fe9b555c46c3f94e2d496e9c5b7f87f55b",
+          "min_sdk": 30,
+          "target_sdk": 36,
+          "abis": [
+            "arm64-v8a",
+            "armeabi-v7a",
+            "x86",
+            "x86_64"
+          ],
+          "permissions": [
+            "org.gostroid.gostnotes.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+          ],
+          "trackers": [],
+          "ads": [],
+          "services": [],
+          "domains": [
+            "goo.gle",
+            "youtrack.jetbrains.com"
+          ],
+          "added": 1797858745,
+          "changelog": ""
+        },
         {
           "version_code": 1,
           "version_name": "0.1.0",
