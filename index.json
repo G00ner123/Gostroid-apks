@@ -2,10 +2,10 @@
   "format": 1,
   "name": "Gostroid official repository",
   "mirrors": [],
-  "generated": 1798035859,
+  "generated": 1798555050,
   "ledger_head": {
-    "seq": 39,
-    "hash": "0de734d0bc7eef93574134ef9b53988e2ddca4c564288b1772b1f1e2c7524f5a"
+    "seq": 40,
+    "hash": "9155c5825bba097478ea57f4ed6da7740bd505e8d14465f5401259a9dc8de658"
   },
   "apps": [
     {
@@ -929,6 +929,51 @@
       "icon": "",
       "icon_sha256": "",
       "versions": [
+        {
+          "version_code": 14,
+          "version_name": "0.14.0",
+          "apk": "apk/app.gostroid.store_14.apk",
+          "size": 30538818,
+          "sha256": "c0b2d44d671ca60dae20fd4143402d363877972b5dcd9231228eb1861f0b6e17",
+          "signer_sha256": "1d04dd7e6185d64ad9c44407839ea114fbeb91255bc4cb26d23e4d97abcb80f2",
+          "min_sdk": 35,
+          "target_sdk": 36,
+          "abis": [
+            "arm64-v8a",
+            "armeabi-v7a",
+            "x86",
+            "x86_64"
+          ],
+          "permissions": [
+            "android.permission.ACCESS_NETWORK_STATE",
+            "android.permission.FOREGROUND_SERVICE",
+            "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+            "android.permission.INTERNET",
+            "android.permission.POST_NOTIFICATIONS",
+            "android.permission.QUERY_ALL_PACKAGES",
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            "android.permission.REQUEST_DELETE_PACKAGES",
+            "android.permission.REQUEST_INSTALL_PACKAGES",
+            "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION",
+            "app.gostroid.store.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+          ],
+          "trackers": [],
+          "ads": [],
+          "services": [],
+          "domains": [
+            "api.github.com",
+            "check.torproject.org",
+            "codeberg.org",
+            "github.com",
+            "gitlab.com",
+            "goo.gle",
+            "i2p-projekt.i2p",
+            "raw.githubusercontent.com",
+            "youtrack.jetbrains.com"
+          ],
+          "added": 1798555045,
+          "changelog": ""
+        },
         {
           "version_code": 13,
           "version_name": "0.13.0",
